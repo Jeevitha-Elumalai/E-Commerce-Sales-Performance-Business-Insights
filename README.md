@@ -401,11 +401,7 @@ This project enhanced my practical skills in data analytics, business intelligen
 
 👩💻 Project By
 Jeevitha Elumalai
-Program: AI & Data Analytics
 
-Tool: Microsoft Power BI
 
-Project: Power BI Assignment – E-Commerce Sales Data (DAX & Data Visualization)
-
-<img width="605" height="342" alt="image" src="https://github.com/user-attachments/assets/cdaf4dcb-3e87-4895-bb43-e082f403ce3b" />
+<img width="1206" height="667" alt="Dashboard" src="https://github.com/user-attachments/assets/930b6fb1-bd7b-4fbb-8192-160ffe837d60" />
 
