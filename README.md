@@ -1,5 +1,5 @@
 
-# 📊 Power BI Assignment – E-Commerce Sales Data (DAX & Data Visualization)
+# 📊 Power BI Assignment – E-Commerce Sales Performance & Business Insights (DAX & Data Visualization)
 
 ## 📌 Project Overview
 
@@ -406,5 +406,3 @@ Program: AI & Data Analytics
 Tool: Microsoft Power BI
 
 Project: Power BI Assignment – E-Commerce Sales Data (DAX & Data Visualization)
-
-<img width="605" height="342" alt="image" src="https://github.com/user-attachments/assets/553afa39-99a7-4351-9d6a-7dda1cddc8bf" />
